@@ -1,2 +1,5 @@
 Helloo, this is File 1 from first branch
 
+merged with second branch
+
+Hyyyy , this is file1 from second branch
