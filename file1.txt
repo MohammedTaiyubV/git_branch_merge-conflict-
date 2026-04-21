@@ -1,1 +1,13 @@
 Hiii , this is File 1 from third branch
+
+------------------------------------------
+now first branch merged with master branch where in master branch third branch is alredy is merged
+------------------------------------------
+
+Helloo, this is File 1 from first branch
+
+----------------------------------------
+first branch merged with second branch
+----------------------------------------
+
+Hyyyy , this is file1 from second branch
